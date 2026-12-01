@@ -8,15 +8,17 @@ naming:
     excludes:
       - '**/src/test/kotlin/**Test.kt'
 
+standard-library:
+
+  MultilineRawStringIndentation:
+    # Indentation uses tabs, so one indentation unit is one character.
+    indentSize: 1
+
 style:
 
   NoTabs:
     # I'm a tab guy, I don't pay for space in advance.
     active: false
-
-  MultilineRawStringIndentation:
-    # Indentation uses tabs, so one indentation unit is one character.
-    indentSize: 1
 
   SpacingAfterPackageAndImports:
     excludes:
